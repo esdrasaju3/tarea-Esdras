@@ -1,0 +1,13 @@
+SET
+add() → agrega
+remove() → elimina
+contains() → busca
+for-each → recorrer
+
+MAP 
+put() → agrega
+get() → busca valor
+remove() → elimina por clave
+containsKey() → busca clave
+for-each entrySet() → recorrer
+

@@ -1,0 +1,25 @@
+Stack
+metodos de Stack son:
+push: ingresa datos a la pila 
+pop: muestra y elimina el ultimo dato de la pila 
+peek: muestra cual es el dato al ultimo de la fila 
+empty: sirve para saber si la pila esta vacia 
+
+Integer: solo permite numero enteros 
+
+
+Queve 
+add(): Inserta elemento (lanza excepción si falla).
+offer(e) → inserta elemento (retorna false si falla).
+peek() → ver el primero sin eliminarlo (null si vacío).
+element() → igual que peek() pero lanza excepción si vacío.
+poll() → saca y devuelve el primero (null si vacío).
+remove() → saca y devuelve el primero (lanza excepción si vacío).
+
+
+Deque:
+addFirst(e) / addLast(e) → inserta al inicio o al final.
+offerFirst(e) / offerLast(e) → igual, pero devuelve false si falla.
+peekFirst() / peekLast() → consulta sin eliminar.
+pollFirst() / pollLast() → elimina y devuelve.
+removeFirst() / removeLast() → igual, pero lanza excepción si vacío.
